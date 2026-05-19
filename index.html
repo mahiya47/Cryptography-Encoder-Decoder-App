@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cryptography Encoder Decoder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <textarea
+          placeholder="Type or Copy the message here!"
+          id="input-box"
+        ></textarea>
+      </div>
+      <div class="middle">
+        <button id="encrypt-btn">Encrypt</button>
+        <button id="decrypt-btn">Decrypt</button>
+        <input type="number" id="shift-key" value="3" min="1" max="25" />
+      </div>
+      <div class="end">
+        <textarea
+          placeholder="Your message will be here after process"
+          id="output-box"
+          readonly
+        ></textarea>
+        <button id="copy-btn">Copy</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
